@@ -1,0 +1,14 @@
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\bin\Debug\net8.0\UserApplication.DataAccess.deps.json
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\bin\Debug\net8.0\UserApplication.DataAccess.runtimeconfig.json
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\bin\Debug\net8.0\UserApplication.DataAccess.dll
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\bin\Debug\net8.0\UserApplication.DataAccess.pdb
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\UserApplication.DataAccess.csproj.AssemblyReference.cache
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\UserApplication.DataAccess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\UserApplication.DataAccess.AssemblyInfoInputs.cache
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\UserApplication.DataAccess.AssemblyInfo.cs
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\UserApplication.DataAccess.csproj.CoreCompileInputs.cache
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\UserApplication.DataAccess.dll
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\refint\UserApplication.DataAccess.dll
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\UserApplication.DataAccess.pdb
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\UserApplication.DataAccess.genruntimeconfig.cache
+D:\Testing\UnitTesting\UserApplication\UserApplication.DataAccess\obj\Debug\net8.0\ref\UserApplication.DataAccess.dll

@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Testing\\UnitTesting\\BankApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{998676FF-68A9-4040-A39E-3AE5265929D0}|XUnitTest\\XUnitTest.csproj|d:\\testing\\unittesting\\bankapp\\xunittest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{998676FF-68A9-4040-A39E-3AE5265929D0}|XUnitTest\\XUnitTest.csproj|solutionrelative:xunittest\\unittest1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B89A472B-1EBD-4691-8F8A-8A2D82092364}|BankApp\\BankApp.csproj|d:\\testing\\unittesting\\bankapp\\bankapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B89A472B-1EBD-4691-8F8A-8A2D82092364}|BankApp\\BankApp.csproj|solutionrelative:bankapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9CF74CA1-8AD0-454C-8EFB-266F92AF7D2C}|BankAppTests\\BankAppTests.csproj|d:\\testing\\unittesting\\bankapp\\bankapptests\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9CF74CA1-8AD0-454C-8EFB-266F92AF7D2C}|BankAppTests\\BankAppTests.csproj|solutionrelative:bankapptests\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 239,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "UnitTest1.cs",
+              "DocumentMoniker": "D:\\Testing\\UnitTesting\\BankApp\\XUnitTest\\UnitTest1.cs",
+              "RelativeDocumentMoniker": "XUnitTest\\UnitTest1.cs",
+              "ToolTip": "D:\\Testing\\UnitTesting\\BankApp\\XUnitTest\\UnitTest1.cs",
+              "RelativeToolTip": "XUnitTest\\UnitTest1.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T04:00:44.896Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Testing\\UnitTesting\\BankApp\\BankAppTests\\Program.cs",
+              "RelativeDocumentMoniker": "BankAppTests\\Program.cs",
+              "ToolTip": "D:\\Testing\\UnitTesting\\BankApp\\BankAppTests\\Program.cs",
+              "RelativeToolTip": "BankAppTests\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T03:55:03.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Testing\\UnitTesting\\BankApp\\BankApp\\Program.cs",
+              "RelativeDocumentMoniker": "BankApp\\Program.cs",
+              "ToolTip": "D:\\Testing\\UnitTesting\\BankApp\\BankApp\\Program.cs",
+              "RelativeToolTip": "BankApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-06T03:49:16.267Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

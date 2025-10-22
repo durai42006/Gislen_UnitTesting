@@ -1,0 +1,14 @@
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\bin\Debug\net8.0\LoginApp.DataAcess.deps.json
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\bin\Debug\net8.0\LoginApp.DataAcess.runtimeconfig.json
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\bin\Debug\net8.0\LoginApp.DataAcess.dll
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\bin\Debug\net8.0\LoginApp.DataAcess.pdb
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\LoginApp.DataAcess.csproj.AssemblyReference.cache
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\LoginApp.DataAcess.GeneratedMSBuildEditorConfig.editorconfig
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\LoginApp.DataAcess.AssemblyInfoInputs.cache
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\LoginApp.DataAcess.AssemblyInfo.cs
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\LoginApp.DataAcess.csproj.CoreCompileInputs.cache
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\LoginApp.DataAcess.dll
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\refint\LoginApp.DataAcess.dll
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\LoginApp.DataAcess.pdb
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\LoginApp.DataAcess.genruntimeconfig.cache
+D:\Testing\UnitTesting\LoginApp\LoginApp.DataAcess\obj\Debug\net8.0\ref\LoginApp.DataAcess.dll

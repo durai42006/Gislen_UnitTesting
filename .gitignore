@@ -1,0 +1,22 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/Assessment-1/Assessment-1/bin/Debug/net8.0
+/Assessment-1/Assessment-1/obj
+/.vs
+/DemoApp/.vs
+/DemoApp/DemoApp/bin/Debug/net8.0
+/DemoApp/DemoApp/obj
+/DemoApp/DemoApp.Business/bin/Debug/net8.0
+/DemoApp/DemoApp.Business/obj
+/DemoApp/DemoApp.DataAccess/bin/Debug/net8.0
+/DemoApp/DemoApp.DataAccess/obj
+/DemoApp/DemoAppUnitTest/bin
+/DemoApp/DemoAppUnitTest/obj
+/DemoApp/UnitTest/obj
+/NewsletterApp/.vs/NewsletterApp
+/NewsletterApp/NewsletterApp/bin/Debug/net8.0
+/NewsletterApp/NewsletterApp/obj
+/NewsletterApp/NewsletterApp.Tests/bin
+/NewsletterApp/NewsletterApp.Tests/obj

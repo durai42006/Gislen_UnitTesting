@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36401.2 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoginApp.API", "LoginApp.API\LoginApp.API.csproj", "{FBCCA939-685D-4803-9958-EADF841610C9}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "LoginAppTests", "LoginAppTests", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoginApp.Business", "LoginApp.Business\LoginApp.Business.csproj", "{29C44223-7879-41D5-9F04-BB4772604106}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "LoginApp.DataAcess", "LoginApp.DataAcess\LoginApp.DataAcess.csproj", "{D36D4568-8983-4A62-84B2-DA2CF488E695}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{FBCCA939-685D-4803-9958-EADF841610C9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FBCCA939-685D-4803-9958-EADF841610C9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FBCCA939-685D-4803-9958-EADF841610C9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FBCCA939-685D-4803-9958-EADF841610C9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{29C44223-7879-41D5-9F04-BB4772604106}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{29C44223-7879-41D5-9F04-BB4772604106}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{29C44223-7879-41D5-9F04-BB4772604106}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{29C44223-7879-41D5-9F04-BB4772604106}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D36D4568-8983-4A62-84B2-DA2CF488E695}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D36D4568-8983-4A62-84B2-DA2CF488E695}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D36D4568-8983-4A62-84B2-DA2CF488E695}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D36D4568-8983-4A62-84B2-DA2CF488E695}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {229774FD-C037-40C2-830C-8DF6E6EF7EF6}
+	EndGlobalSection
+EndGlobal

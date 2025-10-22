@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\Testing\\UnitTesting\\UserApplication\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F127AF72-CBC7-4DC8-83A8-4468F18E3865}|UserApplication.DataAccess\\UserApplication.DataAccess.csproj|d:\\testing\\unittesting\\userapplication\\userapplication.dataaccess\\context\\maindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F127AF72-CBC7-4DC8-83A8-4468F18E3865}|UserApplication.DataAccess\\UserApplication.DataAccess.csproj|solutionrelative:userapplication.dataaccess\\context\\maindbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA1CFFDD-6378-4AE1-86DF-67E6E934D166}|UserApplication.API\\UserApplication.API.csproj|d:\\testing\\unittesting\\userapplication\\userapplication.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA1CFFDD-6378-4AE1-86DF-67E6E934D166}|UserApplication.API\\UserApplication.API.csproj|solutionrelative:userapplication.api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA1CFFDD-6378-4AE1-86DF-67E6E934D166}|UserApplication.API\\UserApplication.API.csproj|d:\\testing\\unittesting\\userapplication\\userapplication.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{AA1CFFDD-6378-4AE1-86DF-67E6E934D166}|UserApplication.API\\UserApplication.API.csproj|solutionrelative:userapplication.api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AA1CFFDD-6378-4AE1-86DF-67E6E934D166}|UserApplication.API\\UserApplication.API.csproj|d:\\testing\\unittesting\\userapplication\\userapplication.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AA1CFFDD-6378-4AE1-86DF-67E6E934D166}|UserApplication.API\\UserApplication.API.csproj|solutionrelative:userapplication.api\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 239,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "D:\\Testing\\UnitTesting\\UserApplication\\UserApplication.API\\appsettings.json",
+              "RelativeDocumentMoniker": "UserApplication.API\\appsettings.json",
+              "ToolTip": "D:\\Testing\\UnitTesting\\UserApplication\\UserApplication.API\\appsettings.json",
+              "RelativeToolTip": "UserApplication.API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAACXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-10-08T19:18:18.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MainDbContext.cs",
+              "DocumentMoniker": "D:\\Testing\\UnitTesting\\UserApplication\\UserApplication.DataAccess\\Context\\MainDbContext.cs",
+              "RelativeDocumentMoniker": "UserApplication.DataAccess\\Context\\MainDbContext.cs",
+              "ToolTip": "D:\\Testing\\UnitTesting\\UserApplication\\UserApplication.DataAccess\\Context\\MainDbContext.cs",
+              "RelativeToolTip": "UserApplication.DataAccess\\Context\\MainDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T19:16:57.764Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\Testing\\UnitTesting\\UserApplication\\UserApplication.API\\Program.cs",
+              "RelativeDocumentMoniker": "UserApplication.API\\Program.cs",
+              "ToolTip": "D:\\Testing\\UnitTesting\\UserApplication\\UserApplication.API\\Program.cs",
+              "RelativeToolTip": "UserApplication.API\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T19:05:14.57Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "D:\\Testing\\UnitTesting\\UserApplication\\UserApplication.API\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "UserApplication.API\\Controllers\\UserController.cs",
+              "ToolTip": "D:\\Testing\\UnitTesting\\UserApplication\\UserApplication.API\\Controllers\\UserController.cs",
+              "RelativeToolTip": "UserApplication.API\\Controllers\\UserController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-08T18:44:34.065Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,15 @@
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\bin\Debug\net8.0\UserApplication.Business.deps.json
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\bin\Debug\net8.0\UserApplication.Business.dll
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\bin\Debug\net8.0\UserApplication.Business.pdb
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\bin\Debug\net8.0\UserApplication.DataAccess.dll
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\bin\Debug\net8.0\UserApplication.DataAccess.pdb
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\UserApplication.Business.csproj.AssemblyReference.cache
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\UserApplication.Business.GeneratedMSBuildEditorConfig.editorconfig
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\UserApplication.Business.AssemblyInfoInputs.cache
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\UserApplication.Business.AssemblyInfo.cs
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\UserApplication.Business.csproj.CoreCompileInputs.cache
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\UserAppl.D9FA59FD.Up2Date
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\UserApplication.Business.dll
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\refint\UserApplication.Business.dll
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\UserApplication.Business.pdb
+D:\Testing\UnitTesting\UserApplication\UserApplication.Business\obj\Debug\net8.0\ref\UserApplication.Business.dll
